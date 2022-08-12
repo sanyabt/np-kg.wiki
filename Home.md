@@ -28,3 +28,28 @@ NP-KG aims to generate mechanistic hypotheses for pharmacokinetic NPDIs concerni
 * [Poster](https://sanyabt.github.io/files/talks/AMIA_2022_poster.pdf) on relation extraction evaluation presented at the AMIA Informatics Summit 2022.
 * [Talk and poster](https://doi.org/10.5281/zenodo.5736386) on the natural product ontology extensions presented at the Intelligent Systems for Molecular Biology (ISMB) Bio-ontologies COSI 2021
 * NP-KG preliminary work presented at the Pitt-CMU Medical Informatics Colloquium ([Recorded Talk](https://pitt.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a65ba3b6-3680-4b1f-ac34-adf301405b94))
+
+***
+
+This project is licensed under Apache License 2.0 - see the [LICENSE.md](https://github.com/sanyabt/np-kg/blob/main/LICENSE) file for details. If you intend to use any of the information on this Wiki, please cite:
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6814508.svg)](https://doi.org/10.5281/zenodo.6814508)
+
+**Zenodo**
+
+```
+@dataset{taneja_sanya_bathla_2022_6814508,
+  author       = {Taneja, Sanya Bathla},
+  title        = {{NP-KG: Knowledge Graph Framework for Natural 
+                   Product-Drug Interactions}},
+  month        = aug,
+  year         = 2022,
+  note         = {{Supporting Grant - National Institutes of Health 
+                   National Center for Complementary and Integrative
+                   Health Grant U54 AT008909}},
+  publisher    = {Zenodo},
+  version      = {v1.0.0},
+  doi          = {10.5281/zenodo.6814508},
+  url          = {https://doi.org/10.5281/zenodo.6814508}
+}
+```
