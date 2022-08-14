@@ -1,7 +1,7 @@
 Welcome to the NP-KG wiki!
 
 ## NP-KG
-NP-KG is a knowledge graph (KG) framework to generate hypotheses for pharmacokinetic natural product-drug interactions (NPDIs). 
+**NP-KG is a knowledge graph (KG) framework to generate hypotheses for pharmacokinetic natural product-drug interactions (NPDIs).** 
 
 #### What are natural products?
 Natural products include herbal and other botanical products used for complementary health approaches. Traditional herbal medicines have been used for centuries and are now being used to supplement modern pharmacotherapy. Sale of herbal products continue to grow all over the world, however, botanical natural products sold as dietary supplements in the United States are regulated differently than pharmaceutical drugs. While many natural products have purported benefits and widespread usage, understanding the potential risks and benefits of use of natural products is important.
