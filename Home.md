@@ -15,7 +15,7 @@ NP-KG aims to generate mechanistic hypotheses for pharmacokinetic NPDIs concerni
 ### NP-KG Releases
 **Current release**
 * [v1.0.0]()
-    * [Download NP-KG (v1.0.0)](https://doi.org/10.5281/zenodo.6814508)
+    * [Download NP-KG (v1.0.1)](https://doi.org/10.5281/zenodo.7011488)
 
 
 ### Contributors
