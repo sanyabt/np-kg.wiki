@@ -26,6 +26,7 @@ NP-KG aims to generate mechanistic hypotheses for pharmacokinetic NPDIs concerni
 
 
 ### Publications and Presentations
+* [NP-KG Preprint](https://doi.org/10.48550/arXiv.2209.11950): Developing a Knowledge Graph Framework for Pharmacokinetic Natural Product-Drug Interactions
 * [Talk and poster](https://doi.org/10.5281/zenodo.6941350) related to named entity recognition evaluation in NP-KG presented at the Intelligent Systems for Molecular Biology (ISMB) Bio-ontologies COSI 2022
 * [Poster](https://sanyabt.github.io/files/talks/AMIA_2022_poster.pdf) on relation extraction evaluation presented at the AMIA Informatics Summit 2022.
 * [Talk and poster](https://doi.org/10.5281/zenodo.5736386) on the natural product ontology extensions presented at the Intelligent Systems for Molecular Biology (ISMB) Bio-ontologies COSI 2021
