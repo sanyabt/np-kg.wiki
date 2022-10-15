@@ -27,6 +27,9 @@ NP-KG is an integration of biomedical ontologies and databases from the [PheKnow
 * Tiffany J. Callahan
 * Richard D. Boyce [primary mentor]
 * Mary F. Paine [research mentor]
+* Marcin P. Joachimiak
+* Halil Kilicoglu
+* Sandra Kane-Gill
 
 
 ### Publications and Presentations
