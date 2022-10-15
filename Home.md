@@ -12,11 +12,15 @@ Botanical and other natural products are being increasingly used for complementa
 #### What is NP-KG for?
 NP-KG aims to generate mechanistic hypotheses for pharmacokinetic NPDIs concerning popular botanical natural products (such as green tea and kratom) to understand the mechanisms underlying the interactions and prevent adverse interactions. NP-KG contains biomedical ontologies, drug databases, linked open data, and triples extracted from biomedical literature related to natural products. 
 
+#### What does NP-KG contain?
+NP-KG is an integration of biomedical ontologies and databases from the [PheKnowLator workflow](https://github.com/callahantiff/PheKnowLator) and relation extraction from natural products-related scientific literature. The [PheKnowLator KG](https://user-images.githubusercontent.com/8030363/116839715-98ac4880-ab90-11eb-9e4c-5866a4dcd95c.png) and literature-based graph (figure below) are then combined to create NP-KG. See v1.0.1 for more details of nodes and edges or download NP-KG from the link below to explore.
+
 ### NP-KG Releases
 **Current release**
 * [v1.0.0]()
     * [Download NP-KG (v1.0.1)](https://doi.org/10.5281/zenodo.7011488)
 
+![KG-literature-based](https://github.com/sanyabt/np-kg/blob/main/images/np-kg-mr.jpg)
 
 ### Contributors
 * Sanya B. Taneja
