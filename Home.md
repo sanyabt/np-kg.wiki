@@ -35,7 +35,8 @@ NP-KG is an integration of biomedical ontologies and databases from the [PheKnow
 
 
 ### Publications and Presentations
-* [NP-KG Preprint](https://doi.org/10.48550/arXiv.2209.11950): Developing a Knowledge Graph Framework for Pharmacokinetic Natural Product-Drug Interactions
+* [NP-KG](https://doi.org/10.1016/j.jbi.2023.104341): Developing a Knowledge Graph for Pharmacokinetic Natural Product-Drug Interactions
+* [Poster](https://doi.org/10.1007/s40264-023-01289-1) related to generating hypotheses for pharmacovigilance signals using NP-KG presented at the Advances in Pharmacovigilance for Herbal Medicines Conference 2023.
 * [Talk and poster](https://doi.org/10.5281/zenodo.6941350) related to named entity recognition evaluation in NP-KG presented at the Intelligent Systems for Molecular Biology (ISMB) Bio-ontologies COSI 2022
 * [Poster](https://sanyabt.github.io/files/talks/AMIA_2022_poster.pdf) on relation extraction evaluation presented at the AMIA Informatics Summit 2022.
 * [Talk and poster](https://doi.org/10.5281/zenodo.5736386) on the natural product ontology extensions presented at the Intelligent Systems for Molecular Biology (ISMB) Bio-ontologies COSI 2021
