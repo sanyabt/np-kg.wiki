@@ -17,10 +17,12 @@ NP-KG is an integration of biomedical ontologies and databases from the [PheKnow
 
 ### NP-KG Releases
 **Current release**
-* [v2.0.0](https://github.com/sanyabt/np-kg/wiki/v2.0.0)
-    * [Download NP-KG (v2.0.0)](https://doi.org/10.5281/zenodo.10059190)
+* [v3.0.0](https://github.com/sanyabt/np-kg/wiki/v3.0.0)
+    * [Download NP-KG (v3.0.0)](https://doi.org/10.5281/zenodo.12536780)
 
 **Previous releases**
+* [v2.0.0](https://github.com/sanyabt/np-kg/wiki/v2.0.0)
+    * [Download NP-KG (v2.0.0)](https://doi.org/10.5281/zenodo.10059190)
 * [v1.0.0](https://github.com/sanyabt/np-kg/wiki/v1.0.0)
     * [Download NP-KG (v1.0.1)](https://doi.org/10.5281/zenodo.7011488)
 
@@ -46,23 +48,20 @@ NP-KG is an integration of biomedical ontologies and databases from the [PheKnow
 
 This project is licensed under Apache License 2.0 - see the [LICENSE.md](https://github.com/sanyabt/np-kg/blob/main/LICENSE) file for details. If you intend to use any of the information on this Wiki, please cite:
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.10059190.svg)](https://doi.org/10.5281/zenodo.10059190)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.12536780.svg)](https://doi.org/10.5281/zenodo.12536780)
 
 **Zenodo**
 
 ```
-@dataset{taneja_sanya_bathla_2022_6814507,
+@dataset{taneja_sanya_bathla_2024_12536780,
   author       = {Taneja, Sanya Bathla},
-  title        = {{NP-KG: Knowledge Graph Framework for Natural 
-                   Product-Drug Interactions}},
-  month        = oct,
-  year         = 2023,
-  note         = {{Supporting Grant - National Institutes of Health 
-                   National Center for Complementary and Integrative
-                   Health Grant U54 AT008909}},
+  title        = {{NP-KG: Knowledge Graph for Natural Product-Drug 
+                   Interactions}},
+  month        = jun,
+  year         = 2024,
   publisher    = {Zenodo},
-  version      = {v2.0.0},
-  doi          = {10.5281/zenodo.6814507},
-  url          = {https://doi.org/10.5281/zenodo.6814507}
+  version      = {3.0.0},
+  doi          = {10.5281/zenodo.12536780},
+  url          = {https://doi.org/10.5281/zenodo.12536780}
 }
 ```
